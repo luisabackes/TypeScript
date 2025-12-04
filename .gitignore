@@ -1,0 +1,56 @@
+# ────────────────
+# DEPENDÊNCIAS
+# ────────────────
+node_modules/
+package.json
+package-lock.json
+pnpm-lock.yaml
+yarn.lock
+
+# ────────────────
+# OUTPUTS / BUILD
+# ────────────────
+dist/
+out/
+build/
+
+# ────────────────
+# LOGS
+# ────────────────
+logs/
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# ────────────────
+# SISTEMA OPERACIONAL
+# ────────────────
+.DS_Store
+Thumbs.db
+
+# ────────────────
+# EDITORES / IDE
+# ────────────────
+.vscode/
+.idea/
+*.sublime-workspace
+
+# ────────────────
+# AMBIENTE
+# ────────────────
+.env
+.env.local
+.env.*.local
+
+# ────────────────
+# ARQUIVOS TEMPORÁRIOS
+# ────────────────
+*.tmp
+*.temp
+
+# ────────────────
+# PASTAS INTERNAS DE PRÁTICA
+# ────────────────
+**/node_modules/
+**/*.log
